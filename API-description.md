@@ -96,6 +96,8 @@ A user has an ID depending on user profile or device specific identifiers. Each 
 Each picture has an ID, the accompanying place ID and user ID, a timestamp, a description and can have 0 or more reports for incorrect information or inappropriate behavior. 
 The reports can be either for places, reviews or images and include the ID of the object they are assigned to. Each report also has a general ID, a type (depending on incorrect information or inappropriate behavior), a user ID and a timestamp.
 The system stores the reviews for each place to enable ranking and sorting by popularity.
+
+<img width="1154" height="619" alt="diagram" src="https://github.com/user-attachments/assets/6c425369-6ebd-4744-94d3-e47556dda3ee" />
 ---
 
 ## API consumers
