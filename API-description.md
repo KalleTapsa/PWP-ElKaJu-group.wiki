@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+The 'Peculiar Places' API is for storing and managing community locations. Anyone is able to add locations and information regarding them. (name, category, description, address, postal code, city, spatial data, operating hours if applicable, user, application, trust score). Users will also be able to give reviews for the locations and share pictures relating to that location. There will be a reporting system which combined with the reviews will form a trust score that the applications using the API can use for hiding inappropriate or incorrect locations or information. User authentication will be implemented through either user accounts or device specific identifiers. This will prevent spam and allow edits by the same device/user. Each location will have an ‘application’ attribute which different applications can use to identify their own locations when querying.
+
+The API could be used for example by a mobile application for restaurants where users can share their favourite places to eat at and review the places they've gone to.
 
 ---
 
@@ -89,8 +91,11 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
-
+The ‘Peculiar Places’ API permits users to create places and interact with them. The system contains a list of places and a list of users. Each place has an ID, a name, a description (optional), a category (optional), an address (optional), postal code (optional), city (optional), geolocation, operating hours (optional), the associated user ID and trust score. A place may contain 0 or more images, 0 or more reviews and 0 or more reports. Users can review places, add pictures and report images, reviews and places for incorrect information or inappropriate behavior.
+A user has an ID depending on user profile or device specific identifiers. Each user can review 0 or more places, add images to 0 or more places and report 0 or more places, reviews or images. Each place can receive reviews, pictures and reports from 0 or more users. Each review has an ID, the associated place ID and user ID and includes a rating of one up to five stars, the review text and a timestamp. It can have 0 or more reports.
+Each picture has an ID, the accompanying place ID and user ID, a timestamp, a description and can have 0 or more reports for incorrect information or inappropriate behavior. 
+The reports can be either for places, reviews or images and include the ID of the object they are assigned to. Each report also has a general ID, a type (depending on incorrect information or inappropriate behavior), a user ID and a timestamp.
+The system stores the reviews for each place to enable ranking and sorting by popularity.
 ---
 
 ## API consumers
@@ -106,8 +111,26 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
+A dog park application. Users of the app could share their favourite dog parks there and share pictures of the dogpark. The users can also browse parks shared by others. 
 
-:pencil2: *Write your text here*
+How it uses the API. The application interacts with the API to store and retrieve park data.
+When a user first creates an account, the app sends a POST to create that account.
+When the user wants to delete their account they will send a DELETE to the API.
+When a user wants to see all the parks nearby, the app sends a GET request to the API, which returns all the parks close to them.
+When the user wants to add a park to the application they will use POST to send that location and optional description as well as other optional information of the park to the API.
+When the user wants to delete their added park, they will send a DELETE to the API.
+When the user wants to change the description of their added park, they will use PUT to change it.
+When a user wants to see reviews of a park added by another user, they will send GET to the API to see the reviews of that park.
+When the user wants to send a review of that park to the API they will send a POST with the review. 
+When the user wants to change their review, they will send a PUT to the API
+When the user wants to delete their review they will send a DELETE to the API.
+When the user wants to add a picture to a park, they will send a POST and add that picture.
+When the user wants to delete that picture they will use DELETE for that.
+When the user wants to report any picture, park, or review, they will send a POST that has that report and the things id they want to report.
+
+A service that could use our API could be for example an analytics service. 
+Uses GET requests to search all the parks and the number of reviews and pictures associated with the park to calculate which parks are popular. 
+Uses GET requests to search all the parks and the number of reviews and pictures associated with the park to calculate which parks are trending by depending on the timestamps of the reviews and pictures. 
 
 
 
@@ -129,9 +152,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-
-
-:pencil2: *Write your text here*
+Google Places API https://developers.google.com/maps/documentation/places/web-service/op-overview. Google Places API is a CRUD REST API which provides information about places such as their locations, details and photos. It also includes various ways to search for the locations using these attributes, this makes it a CRUD REST instead of pure REST. An Example client using this API is Google Maps. 
 
 ---
 
@@ -139,7 +160,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+We didn’t use AI for the assignment.
 
 ---
 
@@ -147,8 +168,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview and diagram|Jussi Saariniemi|4h| 
+|API consumers and related work|Kalle Tapio|4h| 
+|Main concepts and relations|Elisa Tscholakov|4h| 
+
+
