@@ -91,19 +91,32 @@ USER
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |user_id|int|NOT NULL|Unique integer value for the user|Auto-increment, Unique|Primary key|
 
-Review
+REVIEW
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL|Unique identifier for a review|Auto-increment, Unique|Primary key|
-|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign Key User(id)| 
-|place_id|int|NOT NULL|Reviewed place|Mandatory|Foreign Key Place(id)| 
+|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)| 
+|place_id|int|NOT NULL|Reviewed place|Mandatory|Foreign key Place(id)| 
 |rating|int|NOT NULL|Numerical rating|Mandatory, 0-5|-|
 |review|varchar|-|Text review of a place|Optional|-| 
 |timestamp|datetime|NOT NULL|Time of the review|Mandatory|-|
 |trust_score|decimal|NOT NULL|trust score for the review|Default=4, 0-5|-| 
 
-Report reviews
-||||||| 
+REPORT REVIEWS
+|id|int|NOT NULL|Unique identifier for a report|Auto-increment, Unique|Primary key| 
+|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
+|review_id|int|NOT NULL|id the review|Mandatory|Foreign key Review(id)| 
+|report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
+|timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
+
+IMAGES
+|id|int|NOT NULL|Unique identifier for a images|Auto-increment, Unique|Primary key|
+|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
+|place_id|int|NOT NULL|Reviewed place|Mandatory|Foreign key Place(id)| 
+|image_path|varchar|NOT NULL|Path to the folder where image is stored|Mandatory|-| 
+|description|varchar|-|Description of the image|Optional|-|
+|timestamp|datetime|NOT NULL|Time of when image was posted|Mandatory|-|
+|trust_score|decimal|NOT NULL|trust score for the image|Default=4, 0-5|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
