@@ -86,6 +86,25 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 ||||||| 
 
+USER
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|user_id|int|NOT NULL|Unique integer value for the user|Auto-increment, Unique|Primary key|
+
+Review
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|NOT NULL|Unique identifier for a review|Auto-increment, Unique|Primary key|
+|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign Key User(id)| 
+|place_id|int|NOT NULL|Reviewed place|Mandatory|Foreign Key Place(id)| 
+|rating|int|NOT NULL|Numerical rating|Mandatory, 0-5|-|
+|review|varchar|-|Text review of a place|Optional|-| 
+|timestamp|datetime|NOT NULL|Time of the review|Mandatory|-|
+|trust_score|decimal|NOT NULL|trust score for the review|Default=4, 0-5|-| 
+
+Report reviews
+||||||| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
