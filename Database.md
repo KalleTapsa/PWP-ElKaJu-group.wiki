@@ -92,6 +92,22 @@ REVIEW
 |timestamp|datetime|NOT NULL|Time of the review|Mandatory|-|
 |trust_score|decimal|NOT NULL|trust score for the review|Default=4, 0-5|-| 
 
+PLACES
+|Name | Type|Restrictions|Description|Characteristics | Relations|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|Values greater than 0|Identifier for the place|Unique primary key |Primary Key|
+|place_name|varchar|Not null|Name of the place|-| -|-|
+|description|varchar|-|Description text of the place|Nullable|-|
+|category|varchar|Given categories|Category of the place (e.g. Restaurant)|-|-|
+|address|varchar|Not null|Address of the place|-|-|
+|postal_code|varchar|Valid format for postal codes|Postal code of the place|-|-|
+|city|varchar|Not null|City name of the place|-|-|
+|latitude|decimal|Valid latitude format|Geographic latitude of the place|-|-|
+|longitude|decimal|Valid longitude format|Geogrpahic longitude of the place|-|-|
+|user_id|int|Must exist in user_id|Creator of the place entry|foreign key|To user|
+|application|varchar|-|application where the entry belongs to|-|-|
+|trust_score|decimal|0-5|trustworthiness of the entry|default value:4|-|
+
 REPORT REVIEWS
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
