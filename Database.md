@@ -93,6 +93,7 @@ REVIEW
 |trust_score|decimal|NOT NULL|trust score for the review|Default=4, 0-5|-| 
 
 REPORT REVIEWS
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL|Unique identifier for a report|Auto-increment, Unique|Primary key| 
 |user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
@@ -101,6 +102,7 @@ REPORT REVIEWS
 |timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
 
 IMAGES
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL|Unique identifier for a images|Auto-increment, Unique|Primary key|
 |user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
