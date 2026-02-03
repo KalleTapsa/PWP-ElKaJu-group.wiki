@@ -108,15 +108,6 @@ PLACES
 |application|varchar|-|application where the entry belongs to|-|-|
 |trust_score|decimal|0-5|trustworthiness of the entry|default value:4|-|
 
-REPORT REVIEWS
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int|NOT NULL|Unique identifier for a report|Auto-increment, Unique|Primary key| 
-|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
-|review_id|int|NOT NULL|id the review|Mandatory|Foreign key Review(id)| 
-|report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
-|timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
-
 IMAGES
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -127,6 +118,33 @@ IMAGES
 |description|varchar|-|Description of the image|Optional|-|
 |timestamp|datetime|NOT NULL|Time of when image was posted|Mandatory|-|
 |trust_score|decimal|NOT NULL|trust score for the image|Default=4, 0-5|-| 
+
+REPORT PLACE
+|Name | Type|Restrictions|Description|Characteristics | Relations|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|Values greater than 0|Identifier for the report of the place|Unique primary key |-|
+|user_id|int|Must exist in user_id|Id of the user who is reporting|Foreign key|To user|
+|place_id|int|Must exist in place_id|Id of the reported place|Foreign Key|To place|
+|report_type|enum|Valid format|Either incorrect or inappropriate report|-|-|
+|timestamp|datetime|Valid date and time|Time of the report|Default:current time|-|
+
+REPORT REVIEWS
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|NOT NULL|Unique identifier for a report|Auto-increment, Unique|Primary key| 
+|user_id|int|NOT NULL|User who wrote the review|Mandatory|Foreign key User(id)|
+|review_id|int|NOT NULL|id the review|Mandatory|Foreign key Review(id)| 
+|report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
+|timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
+
+REPORT IMAGE
+|Name | Type|Restrictions|Description|Characteristics | Relations|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|Values greater than 0|Identifier for the report of the image|Unique primary key |-|
+|user_id|int|Must exist in user_id|Id of the user who is reporting|Foreign key|To user|
+|image_id|int|Must exist in image_id|Id of the reported image|Foreign Key|To image|
+|report_type|enum|Valid format|Either incorrect or inappropriate report|-|-|
+|timestamp|datetime|Valid date and time|Time of the report|Default:current time|-|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
