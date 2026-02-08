@@ -188,15 +188,13 @@ REPORT IMAGE
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Copilot was used to generate generic access functions which were then manually refined for our purposes.
 
 ---
 
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Jussi Saariniemi|6h| 
+||Kalle Tapio|6h| 
+||Elisa Tscholakov|6h| 
