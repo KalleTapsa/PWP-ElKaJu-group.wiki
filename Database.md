@@ -76,19 +76,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
-USER
+<img width="1570" height="784" alt="database_diagram" src="https://github.com/user-attachments/assets/f37f8bdb-b5a2-4e47-9043-8be1ded2caad" />
+
+USERS
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|user_id|int|NOT NULL, greater than 0|Unique integer value for the user|Auto-increment, Unique|Primary key|
+|id|int|NOT NULL, greater than 0|Unique integer value for the user|Auto-increment, Unique|Primary key|
 
-REVIEW
+REVIEWS
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL, greater than 0|Unique identifier for a review|Auto-increment, Unique|Primary key|
 |user_id|int|NOT NULL, greater than 0|User who wrote the review|Mandatory|Foreign key User(id)| 
 |place_id|int|NOT NULL, greater than 0|Reviewed place|Mandatory|Foreign key Place(id)| 
 |rating|int|NOT NULL, 0-5|Numerical rating|Mandatory, 0-5|-|
-|review|varchar|-|Text review of a place|Optional|-| 
+|text|varchar|-|Text review of a place|Optional|-| 
 |timestamp|datetime|NOT NULL|Time of the review|Mandatory|-|
 |trust_score|decimal|NOT NULL|trust score for the review|Default=4, 0-5|-| 
 
@@ -96,7 +98,7 @@ PLACES
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL, greater than 0|Unique identifier for a place|Auto-increment, Unique|Primary key|
-|place_name|varchar|NOT NULL|Name of the place|Mandatory|-|
+|name|varchar|NOT NULL|Name of the place|Mandatory|-|
 |description|varchar|-|Description text of the place|Optional|-|
 |category|varchar|Predefined categories|Category of the place (e.g. Restaurant)|Optional|-|
 |address|varchar|NOT NULL|Address of the place|Mandatory|-|
@@ -119,7 +121,7 @@ IMAGES
 |timestamp|datetime|NOT NULL|Time of when image was posted|Mandatory|-|
 |trust_score|decimal|NOT NULL|trust score for the image|Default=4, 0-5|-| 
 
-REPORT PLACE
+REPORTS_PLACE
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL, greater than 0|Unique identifier for a report of a place|Auto-increment, Unique|Primary key|
@@ -128,7 +130,7 @@ REPORT PLACE
 |report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
 |timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
 
-REPORT REVIEWS
+REPORTS_REVIEWS
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL|Unique identifier for a report|Auto-increment, Unique|Primary key| 
@@ -137,7 +139,7 @@ REPORT REVIEWS
 |report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
 |timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
 
-REPORT IMAGE
+REPORTS_IMAGE
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|NOT NULL, greater than 0|Unique identifier for a report of an image|Auto-increment, Unique|Primary key|
@@ -145,8 +147,6 @@ REPORT IMAGE
 |image_id|int|NOT NULL|Id of the reported image|Mandatory|Foreign key Image(id)|
 |report_type|enum|NOT NULL|type of the report|Mandatory, Enum: inappropriate, incorrect, accurate|-|
 |timestamp|datetime|NOT NULL|Time of report|Mandatory|-|
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
 
