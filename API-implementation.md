@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| PlaceCollection             | /places/                               | Collection of places                                 | GET, POST         | Yes         |
+| PlaceItem                   | /places/<place_id>/                    | Single place resource                                | GET, PUT, DELETE  | Yes         |
 
 ---
 
