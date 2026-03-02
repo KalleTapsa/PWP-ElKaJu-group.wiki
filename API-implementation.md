@@ -59,7 +59,6 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | PlaceCollection             | /places/                               | Collection of places, adding of new place                                 | GET, POST         | Yes         |
 | PlaceItem                   | /places/<place_id>/                    | Single place resource                                | GET, PUT, DELETE  | Yes         |
 | PlacesByUser                | /users/<user_id>/places/               | All places created by a specific user                | GET               | Yes         |
-| ReviewCollection            | /reviews/                              | Collection of reviews                                | POST         | Yes         |
 | ReviewById                  | /reviews/<review_id>/                  | Single review resource                               | GET, PUT, DELETE  | Yes         |
 | AllPlaceReviews             | /places/<place_id>/reviews/            | All reviews for a specific place                     | GET               | Yes         |
 | ReviewsByUser               | /users/<user_id>/reviews/              | All reviews written by a user                        | GET               | Yes         |
