@@ -69,10 +69,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | ReportPlaceById        | /places/<int:place_id>/reports/<int:report_id>/           | Single place report                               | GET, DELETE      | Yes         |
 | ReportPlaceByUser      | /users/<int:user_id>/reports/places/                        | All place reports submitted by a user           | GET              | Yes         |
 | AllReviewReports       | /places/<int:place_id>/reviews/<int:review_id>/reports/     | All reports for a review, adding a report       | GET, POST        | Yes         |
-| ReportReviewById       | /places/<int:place_id>/reviews/<int:review_id>/reports/<int:report_id>/ | Single review report                  | GET, DELETE      | Yes         |
+| ReportReviewById       | /places/<int:place_id>/reviews/<int:review_id>/reports/<int:report_id>/ | Single review report                  | GET      | Yes         |
 | ReportReviewByUser     | /users/<int:user_id>/reports/reviews/                        | All review reports submitted by a user          | GET              | Yes         |
 | AllImageReports        | /places/<int:place_id>/images/<int:image_id>/reports/       | All reports for an image, adding a report       | GET, POST        | Yes         |
-| ReportImageById        | /places/<int:place_id>/images/<int:image_id>/reports/<int:report_id>/ | Single image report                     | GET, DELETE      | Yes         |
+| ReportImageById        | /places/<int:place_id>/images/<int:image_id>/reports/<int:report_id>/ | Single image report                     | GET      | Yes         |
 | ReportImageByUser      | /users/<int:user_id>/reports/images/                          | All image reports submitted by a user           | GET              | Yes         |
 
 ---
