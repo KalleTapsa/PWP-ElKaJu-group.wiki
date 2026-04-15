@@ -196,7 +196,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+The API uses URL converters for Places and Images, the other resources do not use URL converters.
 
 ---
 
@@ -247,7 +247,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+The API uses API keys for authentication. POST methods require an API key, this is to ensure valid owners for resources. PUT and DELETE methods require ownership, this is to ensure users can only delete or modify their own resources. GET methods do not require anything, this is since viewing the resources is public. The API keys are distributed by generating a new random key and returning it to the user in the response, the client must store this key.
 
 ---
 
