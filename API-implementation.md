@@ -148,9 +148,6 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
-
-
 The main error we solved with the functional tests was our user authentication, the tests showed that it didn't work as intended and modifications were able to be made with invalid API keys. 
 ---
 
