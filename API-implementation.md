@@ -56,25 +56,25 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 | Resource name          | Resource url                                               | Resource description                               | Supported Methods | Implemented |
 |:----------------------:|:----------------------------------------------------------:|:-------------------------------------------------:|:----------------:|:-----------:|
-| Places                 | /places/                                                   | Collection of places, adding new place           | GET, POST        | Yes         |
-| PlaceItem              | /places/<place:place>/                                     | Single place resource                             | GET, PUT, DELETE | Yes         |
-| PlacesByUser           | /users/<int:user_id>/places/                               | All places created by a specific user           | GET              | Yes         |
-| PlaceReviews           | /places/<int:place_id>/reviews/                             | All reviews for a place, adding a review        | GET, POST        | Yes         |
-| ReviewById             | /places/<int:place_id>/reviews/<int:review_id>/           | Single review resource                            | GET, DELETE      | Yes         |
-| ReviewsByUser          | /users/<int:user_id>/reviews/                               | All reviews written by a user                     | GET              | Yes         |
-| ImageCollection        | /places/<int:place_id>/images/                               | All images for a place, adding an image         | GET, POST        | Yes         |
-| ImageItem              | /places/<int:place_id>/images/<int:image_id>/              | Single image resource                             | GET, DELETE      | Yes         |
-| ImagesByUser           | /users/<int:user_id>/images/                                 | All images uploaded by a user                     | GET              | Yes         |
-| AllPlaceReports        | /places/<int:place_id>/reports/                               | All reports for a place, adding a report        | GET, POST        | Yes         |
-| ReportPlaceById        | /places/<int:place_id>/reports/<int:report_id>/           | Single place report                               | GET, DELETE      | Yes         |
-| ReportPlaceByUser      | /users/<int:user_id>/reports/places/                        | All place reports submitted by a user           | GET              | Yes         |
-| AllReviewReports       | /places/<int:place_id>/reviews/<int:review_id>/reports/     | All reports for a review, adding a report       | GET, POST        | Yes         |
-| ReportReviewById       | /places/<int:place_id>/reviews/<int:review_id>/reports/<int:report_id>/ | Single review report                  | GET      | Yes         |
-| ReportReviewByUser     | /users/<int:user_id>/reports/reviews/                        | All review reports submitted by a user          | GET              | Yes         |
-| AllImageReports        | /places/<int:place_id>/images/<int:image_id>/reports/       | All reports for an image, adding a report       | GET, POST        | Yes         |
-| ReportImageById        | /places/<int:place_id>/images/<int:image_id>/reports/<int:report_id>/ | Single image report                     | GET      | Yes         |
-| ReportImageByUser      | /users/<int:user_id>/reports/images/                          | All image reports submitted by a user           | GET              | Yes         |
-
+| Users                  | /users/, /users/<int:user_id>/                             | User registration (API key) and user deletion      | POST, DELETE     | Yes         |
+| Places                 | /places/                                                   | Collection of places, adding new place             | GET, POST        | Yes         |
+| PlaceItem              | /places/<place:place>/                                     | Single place resource                              | GET, PUT, DELETE | Yes         |
+| PlacesByUser           | /users/<int:user_id>/places/                               | All places created by a specific user              | GET              | Yes         |
+| PlaceReviews           | /places/<int:place_id>/reviews/                            | All reviews for a place, adding a review           | GET, POST        | Yes         |
+| ReviewById             | /places/<int:place_id>/reviews/<int:review_id>/            | Single review resource                             | GET, DELETE      | Yes         |
+| ReviewsByUser          | /users/<int:user_id>/reviews/                              | All reviews written by a user                      | GET              | Yes         |
+| ImageCollection        | /places/<int:place_id>/images/                             | All images for a place, adding an image            | GET, POST        | Yes         |
+| ImageItem              | /places/<int:place_id>/images/<image:image>/               | Single image resource                              | GET, DELETE      | Yes         |
+| ImagesByUser           | /users/<int:user_id>/images/                               | All images uploaded by a user                      | GET              | Yes         |
+| AllPlaceReports        | /places/<int:place_id>/reports/                            | All reports for a place, adding a report           | GET, POST        | Yes         |
+| ReportPlaceById        | /places/<int:place_id>/reports/<int:report_id>/            | Single place report                                | GET, PUT         | Yes         |
+| ReportPlaceByUser      | /users/<int:user_id>/reports/places/                       | All place reports submitted by a user              | GET              | Yes         |
+| AllReviewReports       | /places/<int:place_id>/reviews/<int:review_id>/reports/    | All reports for a review, adding a report          | GET, POST        | Yes         |
+| ReportReviewById       | /places/<int:place_id>/reviews/<int:review_id>/reports/<int:report_id>/ | Single review report                  | GET, PUT         | Yes         |
+| ReportReviewByUser     | /users/<int:user_id>/reports/reviews/                      | All review reports submitted by a user             | GET              | Yes         |
+| AllImageReports        | /places/<int:place_id>/images/<image:image>/reports/       | All reports for an image, adding a report          | GET, POST        | Yes         |
+| ReportImageById        | /places/<int:place_id>/images/<image:image>/reports/<int:report_id>/ | Single image report                     | GET, PUT         | Yes         |
+| ReportImageByUser      | /users/<int:user_id>/reports/images/                       | All image reports submitted by a user              | GET              | Yes         |
 ---
 
 ## Basic implementation
