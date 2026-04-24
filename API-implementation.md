@@ -170,7 +170,7 @@ The API meets REST principles.
 Addressability: The API meets the requirements. Resources have their own stable URLs.
 Uniform Interface: Meets the requirements. The API uses standard HTTP methods correctly, status codes are predictable and everything is consistent.
 Statelessness: Meets the requirements, the API does not rely on stored session states, and every request contains all the necessary info needed.
-Connectedness: The connectedness is pretty weak. Responses don't return navigation links.
+Connectedness: Im not sure about the level of connectedness, if we should have navigation links in responses to improve it or not.
 
 ---
 
