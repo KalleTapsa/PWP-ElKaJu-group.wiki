@@ -265,9 +265,9 @@ The API uses API keys for authentication. POST methods require an API key, this 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Jussi Saariniemi|20h| 
+||Kalle Tapio|| 
+||Elisa Tscholakov|| 
 |||| 
 
 
