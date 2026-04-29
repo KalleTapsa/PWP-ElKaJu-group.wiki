@@ -172,6 +172,7 @@ Uniform Interface: Meets the requirements. The API uses standard HTTP methods co
 Statelessness: Meets the requirements, the API does not rely on stored session states, and every request contains all the necessary info needed.
 Connectedness: Im not sure about the level of connectedness, if we should have navigation links in responses to improve it or not.
 
+Pylint score for the API was 9.38/10 and for the tests 9.54/10
 ---
 
 ## Extras
