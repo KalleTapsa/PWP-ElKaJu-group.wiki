@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+Documentation: https://github.com/KalleTapsa/PWP-ElKaJu-group/blob/main/PeculiarPlaces/doc/openapi.yml
 
 
 ---
