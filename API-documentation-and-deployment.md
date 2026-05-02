@@ -174,7 +174,7 @@ Used Claude haiku 4.5, free, to generate a skeleton for the .yml file, then it w
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Jussi Saariniemi|| 
-||Kalle Tapio|| 
-||Elisa Tscholakov|| 
+||Jussi Saariniemi|10h| 
+||Kalle Tapio|10h| 
+||Elisa Tscholakov|0h| 
 |||| 
