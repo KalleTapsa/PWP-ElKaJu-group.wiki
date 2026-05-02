@@ -116,10 +116,15 @@ List all components you are using and a description of the role and functionalit
 ---
 
 NGINX: Web server, forwards API requests to Gunicorn. It is necessary since you do not want your Python app directly exposed to the internet, so NGINX serves as a safe entrypoint. An alternative would been Apache.
+
 Gunicorn: A Python WSGI (Web Server Gateway Interface) using pre-fork worker model. Runs multiple worker processes that load the Flask app. Necessary for parallel processing, easy to scale. An alternative would be uWSGI.
+
 Supervisor: System that allows us to control Gunicorn, for example starting and stopping. Necessary for us to have control and ease of use of Gunicorn, since Gunicorn can not on its own work as a service. An alternative would be to use Docker.
+
 Flask (+ SQLAlchemy, RESTful and Caching): Python web framework. Defines the API routes, request and response handling, error handling, and database integration. Necessary since it is the core of the whole API. An alternative would be Django.
+
 Swagger: API documentation tool. Necessary for good documentation, makes the API be usable by others. 
+
 SQLite: Database stored as a local file. Necessary for having persistent data for the API. SQLite is ok in low concurrency scenarios, but for real deployment an actual production ready database solution should be chosen, for example PostgreSQL.
 
 ---
