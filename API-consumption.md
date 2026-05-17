@@ -59,7 +59,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Cool Rocks is a web application designed for people to document and share cool rocks they've found, as well as discover cool rocks shared by other users. Users can add descriptions, locations and pictures of cool rocks they've found and review rocks submitted other people. The application displays a map that shows rocks submitted by the community. The Peculiar Places RESTful API acts as the backbone of the application. The API was created with this exact kind of application in mind, so most of the functionalities provided by it are used.
 
 ---
 
