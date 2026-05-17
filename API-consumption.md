@@ -100,7 +100,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+<img width="1058" height="715" alt="GUI_layout" src="https://github.com/user-attachments/assets/7b102f0a-fd6a-4221-a33f-3a06d4eda68b" />
 
 ---
 
