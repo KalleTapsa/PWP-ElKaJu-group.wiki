@@ -91,11 +91,11 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The ‘Peculiar Places’ API permits users to create places and interact with them. The system contains a list of places and a list of users. Each place has an ID, a name, a description (optional), a category (optional), an address (optional), postal code (optional), city (optional), geolocation, operating hours (optional), the associated user ID and trust score. A place may contain 0 or more images, 0 or more reviews and 0 or more reports. Users can review places, add pictures and report images, reviews and places for incorrect information or inappropriate behavior.
-A user has an ID depending on user profile or device specific identifiers. Each user can review 0 or more places, add images to 0 or more places and report 0 or more places, reviews or images. Each place can receive reviews, pictures and reports from 0 or more users. Each review has an ID, the associated place ID and user ID and includes a rating of one up to five stars, the review text and a timestamp. It can have 0 or more reports.
-Each picture has an ID, the accompanying place ID and user ID, a timestamp, a description and can have 0 or more reports for incorrect information or inappropriate behavior. 
-The reports can be either for places, reviews or images and include the ID of the object they are assigned to. Each report also has a general ID, a type (depending on incorrect information or inappropriate behavior), a user ID and a timestamp.
-The system stores the reviews for each place to enable ranking and sorting by popularity.
+The “Peculiar Places” API allows users to find, create and interact with places. The system manages a collection of places and users. Each place includes basic information such as its name, location, geographic coordinates and a trust score. Additional details like descriptions, categories, ... can also be added when available. Every place is linked to the user who created it.
+Users can write reviews, upload images and report content that can contain incorrect information or inappropriate material. A place can therefore include multiple images, reviews and reports which are submitted by different users.
+Each review contains a star rating from one to five, written feedback and the time it was created. Reviews are connected to both the user who wrote them and the place they belong to. Uploaded images are linked to the user who uploaded them and a place and can include descriptions and timestamps.
+Users can also report places, reviews or images. The reports are categorized based on the issue, such as incorrect information or inappropriate behavior and include information about the reporting user and the time of the report.
+The system also stores review data for each place to support features such as popularity rankings and sorting.
 
 <img width="1154" height="619" alt="diagram" src="https://github.com/user-attachments/assets/6c425369-6ebd-4744-94d3-e47556dda3ee" />
 ---
