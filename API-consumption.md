@@ -179,7 +179,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+We did not implement an auxiliary service since we didn't feel that our client needed it. Additionally, with the limited time and the lovelace page dictating that implementing an auxiliary service is only required for grade 5, we didn't see it as necessary. 
 
 ---
 
