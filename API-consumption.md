@@ -242,8 +242,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+GPT 5.5, free version, was used to generate a template for the web application since non of us had previous experience with web development. 
 ---
 
 # Resources allocation
