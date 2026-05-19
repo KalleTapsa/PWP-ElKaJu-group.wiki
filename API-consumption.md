@@ -119,8 +119,10 @@ Draw the screen workflow of your client (show the possible screens that you can 
 </details>
 
 ---
+<img width="1273" height="4524" alt="screen_workflow" src="https://github.com/user-attachments/assets/5769f852-2d60-4b5a-ac19-4b1a68c5d03b" />
 
-:pencil2: *Add your diagrams here*
+
+
 
 ## Client implementation
 
