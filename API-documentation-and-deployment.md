@@ -167,7 +167,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-Used Claude haiku 4.5, free, to generate a skeleton for the .yml file, then it was manually further refined.
+Used GPT 5.5, free, to generate a skeleton for the .yml file, then it was manually further refined.
 
 ---
 
