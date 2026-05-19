@@ -113,28 +113,13 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
-A dog park application. Users of the app could share their favourite dog parks there and share pictures of the dogpark. The users can also browse parks shared by others. 
+A possible use case for the API is a dog park application, where users can share their favourite dog parks, upload pictures and browse parks added by other users.
+The application communicates with the API to store and retrieve information about dog parks, users, reviews and images. When a new user creates an account, the app sends the necessary information to the API to register them. Users can also delete their accounts.
+To help users discover parks nearby, the app can request park data from the API based on the user’s location. Users can add new dog parks by submitting details such as the exact location, description and other information. They can also edit or remove dog parks they previously added.
+Additionally, users can view reviews from others, write their own reviews, edit them or remove. In addition, users can upload pictures of dog parks or delete them.
+Users can also report parks, reviews or images that contain incorrect or inappropriate content. These reports are sent to the API together with the ID of the reported content.
 
-How it uses the API. The application interacts with the API to store and retrieve park data.
-When a user first creates an account, the app sends a POST to create that account.
-When the user wants to delete their account they will send a DELETE to the API.
-When a user wants to see all the parks nearby, the app sends a GET request to the API, which returns all the parks close to them.
-When the user wants to add a park to the application they will use POST to send that location and optional description as well as other optional information of the park to the API.
-When the user wants to delete their added park, they will send a DELETE to the API.
-When the user wants to change the description of their added park, they will use PUT to change it.
-When a user wants to see reviews of a park added by another user, they will send GET to the API to see the reviews of that park.
-When the user wants to send a review of that park to the API they will send a POST with the review. 
-When the user wants to change their review, they will send a PUT to the API
-When the user wants to delete their review they will send a DELETE to the API.
-When the user wants to add a picture to a park, they will send a POST and add that picture.
-When the user wants to delete that picture they will use DELETE for that.
-When the user wants to report any picture, park, or review, they will send a POST that has that report and the things id they want to report.
-
-A service that could use our API could be for example an analytics service. 
-Uses GET requests to search all the parks and the number of reviews and pictures associated with the park to calculate which parks are popular. 
-Uses GET requests to search all the parks and the number of reviews and pictures associated with the park to calculate which parks are trending by depending on the timestamps of the reviews and pictures. 
-
-
+Another possible use of the API is an analytics service. This service could analyze parks, reviews and uploaded images to identify which parks are the most popular. Popularity could be determined by the number of reviews and Pictures and trending parks could be identified based on the recent activity and timestamps of the reviews and uploads.
 
 ## Related work
 <details>
