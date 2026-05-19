@@ -248,8 +248,7 @@ GPT 5.5, free version, was used to generate a template for the web application s
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||Jussi Saariniemi|20h| 
+||Kalle Tapio|25h| 
+||Elisa Tscholakov|5h| 
 |||| 
