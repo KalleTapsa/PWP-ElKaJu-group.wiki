@@ -272,7 +272,7 @@ Models used was GPT 5.5, free version. Prompts have not been saved. Code generat
 |:------: |:----------:|:----------------:|
 ||Jussi Saariniemi|20h| 
 ||Kalle Tapio|25h| 
-||Elisa Tscholakov|20h| 
+||Elisa Tscholakov|25h| 
 |||| 
 
 
