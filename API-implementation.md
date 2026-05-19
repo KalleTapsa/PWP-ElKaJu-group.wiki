@@ -238,7 +238,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 The API uses a simple in-memory cache implemented with the global IMAGE_CACHE. It is only implemented for the get images by place (ImageCollection), because getting all images for a place is most likely a common operation and caching reduces repeated database queries and improves the response time. The cache stores a list of images for each place_id, while also using the place_id itself as the cache key.
 The cache does not have a fixed expiration time, but manually removes entries to ensure that it stays up to date.
 The cache entry for a place is removed whenever there is a successful upload or a succesful deletion of images to ensure that no old data is being returned.
-Single images are not cashed, because the normal database operation for that is fast enough. And images by user are also not cached, because while it returns multiple images, it is most likely accessed less frequently and the caching would require an additional invalidation logic whenever a user uploads or deletes an image.
+Single images are not cashed, because the normal database operation for that is fast enough. And images by user are also not cached, because while it returns multiple images, it is most likely accessed less frequently and the caching would require an additional logic whenever a user uploads or deletes an image.
 
 ---
 
