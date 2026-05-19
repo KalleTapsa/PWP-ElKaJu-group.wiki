@@ -64,7 +64,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-Couple of things I would do to improve the API would be making some kind of pagination for get places, reviews, images, and reports. Currently there is none, but for example for the get places we could add pagination depending on the location where the user is and it would fetch only places that are in a certain radius from him.   
+Couple of things I would do to improve the API would be making some kind of pagination for get places, reviews, images, and reports. Currently there is none, but for example for the get places we could add pagination depending on the location where the user is and it would fetch only places that are in a certain radius from him. Also if there was for example a lot of reviews for a place there should be pagination for that also since we should not load million reviews at once. Then also the users, places etc. should have a public id that is an UUID or something similar that is shown and used in the URLs so the integer primary key never leaves the server.
 
 ---
 
