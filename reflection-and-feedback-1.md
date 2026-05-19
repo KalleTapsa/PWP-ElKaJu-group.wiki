@@ -42,12 +42,12 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Kalle Tapio
+## Student name
 ---
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Kalle Tapio
 
 ---
 ## Future Work
@@ -64,10 +64,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-
-
-
-:pencil2: *Write here your text*
+Couple of things I would do to improve the API would be making some kind of pagination for get places, reviews, images, and reports. Currently there is none, but for example for the get places we could add pagination depending on the location where the user is and it would fetch only places that are in a certain radius from him.   
 
 ---
 
