@@ -8,7 +8,7 @@
 * FINAL. Reflection and evaluation
   * [Reflection and feedback. Kalle Tapio](reflection-and-feedback-1)
   * [Reflection and feedback. Jussi Saariniemi](reflection-and-feedback-2)
-  * [Reflection and feedback. Student 3](reflection-and-feedback-3)
+  * [Reflection and feedback. Elisa Tscholakov](reflection-and-feedback-3)
   * [Reflection and feedback. Student 4](reflection-and-feedback-4)
 * [Extra Work](extra_work.md)
 * [Project Management and Exercises](project-management-and-exercises)
