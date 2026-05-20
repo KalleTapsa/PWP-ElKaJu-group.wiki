@@ -64,7 +64,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-Couple of things I would do to improve the API would be making some kind of pagination for get places, reviews, images, and reports. Currently there is none, but for example for the get places we could add pagination depending on the location where the user is and it would fetch only places that are in a certain radius from him. Also if there was for example a lot of reviews for a place there should be pagination for that also since we should not load million reviews at once. Then also the users, places etc. should have a public id that is an UUID or something similar that is shown and used in the URLs so the integer primary key never leaves the server.
+Couple of things I would do to improve the API would be making some kind of pagination for get places, reviews, images, and reports. Currently there is none, but for example for the get places we could add pagination depending on the location where the user is and it would fetch only places that are in a certain radius from him. Also if there was for example a lot of reviews for a place there should be pagination for that also since we should not load million reviews at once. Then also the users, places etc. should have a public id that is an UUID or something similar that is shown and used in the URLs so the integer primary key never leaves the server. Also, in the current version of the API there is no rate limiting for any calls, so that could be done to prevent brute force on login or abusing other end points. Hypermedia could also be added to calls so clients would not have to hardcode urls. 
+
+The client could be improved by adding more error states to textfields so users would know better what they are doing wrong when trying to add wrong kind of information. Also the client now stores the users authentication token to localStorage and they can't delete their user at all. Instead of using localStorage we could use HttpOnly Cookies which are a bit more secure. We currently also have no pagination on the client because the API doesn't have that either so adding that to the client would also make it more user friendly when fetching a lot of places, reviews, etc. 
 
 ---
 
@@ -82,9 +84,7 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-
-
-:pencil2: *Write here your text*
+The API has a lot of resources and calls we didn't end up using for the client so I think I would not implement those and focus on making some security measures and other things I talked about above. I also felt like the client could have been better if we started earlier with it, so I would have started implementing that when we were already doing the API itself to know which things we actually need. 
 
 ---
 
@@ -105,7 +105,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Main difficulties were with the client since none of us had any previous experience on creating UI clients on the web. Learning React so quickly was a bit frustrating, but we managed to do something at least. Also, the API implementation took us a lot longer than I thought it would. There was just so many things to consider and I felt like we didn't see eye to eye on some stuff so it slowed us down a bit. After handling the API implementation the documentation and deployment part was quite easy. The instructions on exercise 3 were very good so we could follow those almost the same for our project also.
 
 ---
 
