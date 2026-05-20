@@ -105,7 +105,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-Main difficulties were with the client since none of us had any previous experience on creating UI clients on the web. Learning React so quickly was a bit frustrating, but we managed to do something at least. Also, the API implementation took us a lot longer than I thought it would. There was just so many things to consider and I felt like we didn't see eye to eye on some stuff so it slowed us down a bit. After handling the API implementation the documentation and deployment part was quite easy. The instructions on exercise 3 were very good so we could follow those almost the same for our project also.
+Main difficulties were with the client since none of us had any previous experience on creating UI clients on the web. Learning React so quickly was a bit frustrating, but we managed to do something at least. The client ended up being better than I though at least, since there are so many React tutorials on the internet and AI helped with that also when encountering mysterious problems. There were for example some re-rendering problems after sending images and without tutorials and AI I would not had figured out what was the reason for that.
+
+Also, the API implementation took us a lot longer than I thought it would. There was just so many things to consider and I felt like we didn't see eye to eye on some stuff so it slowed us down a bit. For example we implemented reports for places, review, and images, but in my opinion we could have left it only for images and places.
+
+After handling the API implementation the documentation and deployment part was quite easy. The instructions on exercise 3 for deployment were very good so we could follow those almost the same for our project also. Of course it was a bit tiring implementing and reviewing the API documentation part, but after it was done I finally felt like we are actually creating something useful and that with a bit of work could be actually used.
 
 ---
 
@@ -124,8 +128,11 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
+As we already stated in the live presentation of our project it felt like the client requirements felt disconnected from the rest of the course. The course was about API design and implementation rather than frontend development. Building the React UI from no previous experience just felt too steep of a step and because we were tangled on that we decided to not even try to do the auxiliary service. I think there could have been more attention also for endpoint protection like rate limiting and non-sequential identifiers. 
 
-:pencil2: *Write here your text*
+I think what should be changed is to lose the client implementation part from the project completely or just improve it up to date with the exercises. The project is quite time consuming already to the deployment part and because this course is about the API implementation I think the client part should not be as big as it is right now. 
+
+What I would not change is the current exercises. They are very thoughtfully implemented and I learned a lot from them. I would just add something more about the security measures.
 
 ---
 
