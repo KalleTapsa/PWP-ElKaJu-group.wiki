@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Elisa Tscholakov
 
 ---
 ## Future Work
@@ -67,7 +67,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: There are a few things that could be improved in our RESTful API and also the client application. The test coverage should have been higher. The reason for that was that we finished the tests before we finished the code.
+For the client application, there could be better error responses, e.g. if the name is missing while creating a new place or a more detailed one, when the image one is trying to upload is too big. Feedback for success is not necessary, but still nice for the user to see if everything worked. Also the overall UX design could be a bit nicer.
 
 ---
 
@@ -87,7 +88,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: When I would start the project again from scratch now, I would start the documentation right from the beginning. Also tests should probably be started sooner than we did and they should evolve with the project and are not finished when one is still working on the project.
 
 ---
 
@@ -108,7 +109,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The project was fun and I really liked to work with teammates that could explain some of the stuff. The main difficulties for me were in the beginning of this course (Deliverable 2 and 3). To get into the topic and to know where to start and with what, was a bit difficult at first.
 
 ---
 
@@ -128,7 +129,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I really learned a lot in this course, but I also have to say that it was a lot more workload than for my other Courses, maybe because I did not have any previous experience on that topic. For me personally, I think it would have been nice to have some more lectures on APIs to learn more about it there and not while self-studying. But I think it was nice to have the exercises as an orientation for the main project and I would definitely keep them.
 
 ---
 
